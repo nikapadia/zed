@@ -581,6 +581,10 @@ pub struct StatusBarSettingsContent {
     ///
     /// Default: false
     pub line_endings_button: Option<bool>,
+    /// Whether to show the on-disk size of the active file in the status bar.
+    ///
+    /// Default: false
+    pub file_size_indicator: Option<bool>,
     /// Whether to show the active encoding button in the status bar.
     ///
     /// Default: non_utf8

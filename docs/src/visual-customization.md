@@ -366,6 +366,9 @@ TBD: Centered layout related settings
     // Clicking the button brings up the line-ending selector.
     // Defaults to false.
     "line_endings_button": false,
+    // Show/hide the on-disk size of the active file.
+    // Defaults to false.
+    "file_size_indicator": false,
     // Show/hide a button that displays the buffer's character encoding.
     // If set to "non_utf8", the button is hidden only for UTF-8 without BOM.
     // Defaults to "non_utf8".

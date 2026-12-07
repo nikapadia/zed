@@ -1,4 +1,5 @@
 pub mod cursor_position;
+pub mod file_size;
 
 use cursor_position::UserCaretPosition;
 use editor::{
